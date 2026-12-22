@@ -242,7 +242,7 @@
         <li><a href="#datos">1. Datos que recopilamos</a></li>
         <li><a href="#permisos">2. Permisos del dispositivo</a></li>
         <li><a href="#finalidades">3. Finalidades</a></li>
-        <li><a href="#seguridad">4. Infraestructura y seguridad</a></li>
+        <li><a href="#seguridad">4. Proveedores y servicios técnicos</a></li>
         <li><a href="#eliminacion">5. Eliminación de cuenta y derechos ARCO</a></li>
         <li><a href="#menores">6. Menores de edad</a></li>
         <li><a href="#cambios">7. Cambios a esta política</a></li>
@@ -252,23 +252,27 @@
 
     <main>
       <p>Farmacia Andrea, en conjunto con el desarrollador de la aplicación, Krysto Alberto Adan Jauregui Zuñiga (Softlyno), con domicilio en Sierra Madre Oriental #102, Col. Las Hilamas, C.P. 37407, León, Guanajuato, México, es responsable del tratamiento, resguardo y protección de los datos personales recabados a través de la aplicación móvil Farmacia Andrea.</p>
-      <p>Esta Política de Privacidad describe qué información recopilamos, cómo la utilizamos, qué permisos del dispositivo requiere la aplicación y cómo puedes consultar, modificar o eliminar tus datos en cualquier momento.</p>
+      <p>Esta Política de Privacidad describe qué información recopilamos, cómo la utilizamos, qué servicios técnicos y permisos del dispositivo emplea la aplicación y cómo puedes consultar, modificar o eliminar tus datos en cualquier momento.</p>
 
       <section id="datos">
-        <h2>1. Datos personales que recopilamos</h2>
-        <p>Para operar el programa de lealtad y puntos de Farmacia Andrea, recopilamos únicamente los datos estrictamente necesarios:</p>
+        <h2>1. Datos personales y técnicos que recopilamos</h2>
+        <p>Para operar el programa de lealtad y puntos de Farmacia Andrea, recopilamos los siguientes datos:</p>
         <dl>
           <div>
             <dt>Identificación y contacto</dt>
-            <dd>Nombre y dirección de correo electrónico proporcionados al crear tu cuenta.</dd>
+            <dd>Nombre, apellidos, número de teléfono y dirección de correo electrónico proporcionados al registrarte.</dd>
           </div>
           <div>
-            <dt>Credenciales de acceso</dt>
-            <dd>Contraseña de tu cuenta, la cual se procesa y almacena de forma cifrada mediante el sistema de autenticación (nunca se almacena ni se muestra en texto plano).</dd>
+            <dt>Credenciales e identificador de cuenta</dt>
+            <dd>Contraseña almacenada de forma cifrada mediante el sistema de autenticación (nunca visible en texto plano) e identificador interno único de usuario.</dd>
           </div>
           <div>
             <dt>Programa de lealtad</dt>
             <dd>Identificador único de tu tarjeta física (código de barras y/o UID de chip NFC), identificador de tu código QR digital dentro de la app, saldo actual de puntos e historial de compras y canjes registrados en mostrador.</dd>
+          </div>
+          <div>
+            <dt>Datos técnicos y de diagnóstico del lector de códigos (Google ML Kit)</dt>
+            <dd>La aplicación utiliza la biblioteca Google ML Kit en el dispositivo para leer códigos de barras y QR. De acuerdo con el funcionamiento estándar de Google ML Kit, pueden recopilarse métricas técnicas y de diagnóstico (como rendimiento del escáner, modelo del dispositivo, versión del sistema operativo y registro de fallos) para mantener la estabilidad del lector. Estas métricas no incluyen imágenes de tu cámara ni tus datos de compra.</dd>
           </div>
         </dl>
         <p>No recopilamos datos bancarios, números de tarjeta de crédito/débito, ubicación GPS, contactos, historial médico, recetas ni datos sensibles de salud a través de esta aplicación.</p>
@@ -288,7 +292,7 @@
           </div>
           <div>
             <dt>Acceso a Internet y estado de red</dt>
-            <dd>Necesario para autenticar tu sesión, consultar tu saldo actualizado, mostrar tu historial y registrar movimientos de puntos de forma segura.</dd>
+            <dd>Necesario para autenticar tu sesión, confirmar códigos de verificación, consultar tu saldo actualizado, mostrar tu historial y registrar movimientos de puntos de forma segura.</dd>
           </div>
         </dl>
       </section>
@@ -297,23 +301,34 @@
         <h2>3. Finalidades del tratamiento de tus datos</h2>
         <p>Utilizamos tu información exclusivamente para finalidades primarias necesarias para el servicio:</p>
         <ul>
-          <li>Crear, verificar y administrar tu cuenta de usuario en el programa de lealtad.</li>
+          <li>Crear, verificar mediante código por correo electrónico y administrar tu cuenta en el programa de lealtad.</li>
           <li>Vincular tu tarjeta física o tarjeta digital QR para identificarte en sucursal.</li>
           <li>Calcular, acumular y canjear puntos por compras realizadas en Farmacia Andrea.</li>
           <li>Mostrarte tu saldo vigente y el detalle histórico de tus compras y canjes.</li>
-          <li>Gestionar la recuperación de contraseña, el soporte técnico y la atención de tus solicitudes de privacidad.</li>
+          <li>Enviar códigos de verificación de cuenta y de recuperación de contraseña.</li>
+          <li>Atender solicitudes de soporte, garantizar el funcionamiento técnico de la aplicación y dar respuesta a tus solicitudes de privacidad.</li>
         </ul>
         <h3>Publicidad y venta de datos</h3>
         <p>Farmacia Andrea y Softlyno no venden, no alquilan y no comparten tus datos personales con terceros para fines publicitarios, de rastreo ni comerciales. La aplicación no incluye anuncios de terceros.</p>
       </section>
 
       <section id="seguridad">
-        <h2>4. Proveedores de infraestructura y seguridad</h2>
-        <p>Los datos de cuenta, tarjetas y movimientos se almacenan y procesan de forma segura en la infraestructura en la nube de Supabase, que actúa únicamente como proveedor de base de datos y autenticación bajo nuestras instrucciones.</p>
-        <ul>
-          <li>Toda la comunicación entre tu dispositivo y nuestros servidores viaja cifrada en tránsito mediante protocolo HTTPS/TLS.</li>
-          <li>La base de datos aplica políticas estrictas de control de acceso por usuario (Row Level Security), de modo que cada cliente solo puede consultar su propia cuenta, tarjeta e historial.</li>
-        </ul>
+        <h2>4. Proveedores de infraestructura y servicios técnicos</h2>
+        <p>Para operar la aplicación de forma segura, nos apoyamos únicamente en proveedores de infraestructura tecnológica que procesan datos bajo medidas de seguridad estrictas:</p>
+        <dl>
+          <div>
+            <dt>Supabase (base de datos y autenticación)</dt>
+            <dd>Almacena de forma segura las cuentas, tarjetas y movimientos de puntos. Toda la comunicación viaja cifrada en tránsito mediante protocolo HTTPS/TLS y la base de datos aplica políticas de control de acceso por usuario (Row Level Security).</dd>
+          </div>
+          <div>
+            <dt>Proveedor de correo electrónico transaccional (SMTP)</dt>
+            <dd>Procesa tu dirección de correo electrónico únicamente para entregarte los códigos de confirmación de registro y de recuperación de contraseña solicitados por ti.</dd>
+          </div>
+          <div>
+            <dt>Google ML Kit (lectura de códigos de barras y QR)</dt>
+            <dd>Procesa el escaneo localmente en tu dispositivo y puede recopilar datos técnicos de diagnóstico y rendimiento en tránsito cifrado para la estabilidad del componente.</dd>
+          </div>
+        </dl>
       </section>
 
       <section id="eliminacion">
@@ -329,17 +344,17 @@
         </ol>
 
         <h3>Opción B: Solicitar la eliminación o ejercer derechos ARCO fuera de la aplicación</h3>
-        <p>Si ya no tienes instalada la aplicación o deseas ejercer cualquier derecho de acceso, rectificación o cancelación, envía un correo electrónico a <a href="mailto:chumgula@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Farmacia%20Andrea">chumgula@gmail.com</a> desde la dirección de correo registrada en tu cuenta con el asunto <strong>“Solicitud de eliminación de cuenta - Farmacia Andrea”</strong> indicando tu nombre registrado. Atenderemos tu solicitud en un plazo máximo de 10 días hábiles (sin exceder los plazos previstos por la legislación mexicana vigente).</p>
+        <p>Si ya no tienes instalada la aplicación o deseas ejercer cualquier derecho de acceso, rectificación o cancelación, envía un correo electrónico a <a href="mailto:chumgula@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Farmacia%20Andrea">chumgula@gmail.com</a> desde la dirección de correo registrada en tu cuenta con el asunto <strong>“Solicitud de eliminación de cuenta - Farmacia Andrea”</strong> indicando tu nombre completo registrado. Atenderemos tu solicitud en un plazo máximo de 10 días hábiles (sin exceder los plazos previstos por la legislación mexicana vigente).</p>
 
         <h3>Qué datos se eliminan y cuáles se conservan al borrar tu cuenta</h3>
         <dl>
           <div>
             <dt>Se eliminan de forma permanente e inmediata</dt>
-            <dd>Tu cuenta de acceso, contraseña cifrada, nombre, correo electrónico y el vínculo con tu tarjeta física (la cual queda liberada y desasociada de ti). Esta acción es irreversible y el saldo de puntos no canjeados se pierde.</dd>
+            <dd>Tu cuenta de acceso, contraseña cifrada, nombre, apellidos, número de teléfono, correo electrónico y el vínculo con tu tarjeta física (la cual queda liberada y desasociada de ti). Esta acción es irreversible y el saldo de puntos no canjeados se pierde.</dd>
           </div>
           <div>
             <dt>Se conservan de forma anonimizada</dt>
-            <dd>Por motivos de control contable y auditoría interna del establecimiento, los registros numéricos históricos de compras y canjes (monto, puntos y fecha) pueden conservarse completamente anonimizados, desligados de tu nombre, correo o cuenta, de forma que es imposible volver a identificarte.</dd>
+            <dd>Por motivos de control contable y auditoría interna del establecimiento, los registros numéricos históricos de compras y canjes (monto, puntos y fecha) pueden conservarse completamente anonimizados, desligados de tu nombre, teléfono, correo o cuenta, de forma que es imposible volver a identificarte.</dd>
           </div>
         </dl>
       </section>
